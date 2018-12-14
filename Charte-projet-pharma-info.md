@@ -6,7 +6,7 @@ Application mobile permettant connaitre les pharmacies de gardes dans sa commune
 * Difficile de connaitre la situation géographique des pharmacies de garde à Abidjan
 
 ### OBJECTIF GENERAL:
-Développer par groupe de quatre étudiants une application mobile pour android permettant de retrouver les pharmacies de garde les plus proches de soi en 10 séances de 2H
+Développer par un groupe de quatre étudiants une application mobile pour android permettant de retrouver les pharmacies de garde les plus proches de soi en 10 séances de 2H
 
 ### OBJECTIFS SPECIFIQUES :
 L’application devra etre capable :
@@ -16,6 +16,6 @@ L’application devra etre capable :
 * De se mettre à jour une fois par semaine et restée consultable hors ligne
 * Déterminer à l’avance les assurances prises en charge par la pharmacie
 
-###LES RESULTATS ATTENDUS:
+### RESULTATS ATTENDUS:
 * Une application mobile pour android
 * Un guide utilisateur pour l’application
