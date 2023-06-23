@@ -1,12 +1,12 @@
 ### LIBELLE DU THEME:
-Application mobile permettant connaitre les pharmacies de gardes dans sa commune
+Application web permettant connaitre les pharmacies de gardes dans sa commune
 
 ### PROBLEMATIQUE:
 * Difficile de connaitre les pharmacies de garde à certains moments de la nuit et jours fériés à Abidjan
 * Difficile de connaitre la situation géographique des pharmacies de garde à Abidjan
 
 ### OBJECTIF GENERAL:
-Développer par un groupe de quatre étudiants une application mobile pour android permettant de retrouver les pharmacies de garde les plus proches de soi en 10 séances de 2H
+Développer par un groupe de quatre étudiants une application web permettant de retrouver les pharmacies de garde les plus proches de soi en 10 séances de 2H
 
 ### OBJECTIFS SPECIFIQUES:
 L’application devra etre capable :
@@ -17,5 +17,5 @@ L’application devra etre capable :
 * Déterminer à l’avance les assurances prises en charge par la pharmacie
 
 ### RESULTATS ATTENDUS:
-* Une application mobile pour android
+* Une application web
 * Un guide utilisateur pour l’application
